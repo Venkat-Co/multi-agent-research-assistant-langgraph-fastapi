@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "id": "web-001",
+      "title": "Latest Demo Web Note: Search latency playbook",
+      "url": "demo://web/search-latency-playbook",
+      "published_at": "2026-04-20",
+      "snippet": "Teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+      "content": "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    },
+    {
+      "id": "web-002",
+      "title": "Current Demo Evaluation Note: Hallucination control",
+      "url": "demo://web/hallucination-control",
+      "published_at": "2026-04-18",
+      "snippet": "Teams lowered hallucinations with explicit I don't know fallbacks and sentence-level support checks.",
+      "content": "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    },
+    {
+      "id": "web-003",
+      "title": "Latest Observability Note: Route tagging",
+      "url": "demo://web/observability-route-tagging",
+      "published_at": "2026-04-17",
+      "snippet": "Successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+      "content": "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    },
+    {
+      "id": "web-004",
+      "title": "Current Deployment Note: EC2 restart patterns",
+      "url": "demo://web/ec2-restart-patterns",
+      "published_at": "2026-04-15",
+      "snippet": "Small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+      "content": "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    },
+    {
+      "id": "web-005",
+      "title": "Latest Vector Note: Bootstrap retrieval without a vendor",
+      "url": "demo://web/vector-bootstrap",
+      "published_at": "2026-04-13",
+      "snippet": "Teams often start with local hashed embeddings before swapping in a managed vector store.",
+      "content": "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    },
+    {
+      "id": "web-006",
+      "title": "Recent Routing Note: Hybrid questions",
+      "url": "demo://web/hybrid-routing",
+      "published_at": "2026-04-11",
+      "snippet": "Teams improved answer quality by running both internal retrieval and web search for mixed evergreen and current questions.",
+      "content": "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    },
+    {
+      "id": "web-007",
+      "title": "Latest CI Note: Regression gates",
+      "url": "demo://web/regression-gates",
+      "published_at": "2026-04-10",
+      "snippet": "Regression gates block merges on faithfulness, relevance, and latency together.",
+      "content": "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    },
+    {
+      "id": "web-008",
+      "title": "Current Source Ranking Note: Trustworthy assistants",
+      "url": "demo://web/trustworthy-assistants",
+      "published_at": "2026-04-08",
+      "snippet": "Assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+      "content": "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    }
+  ]
+}

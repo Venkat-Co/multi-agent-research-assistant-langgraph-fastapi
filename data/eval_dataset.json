@@ -1,0 +1,3347 @@
+[
+  {
+    "id": "eval-001",
+    "query": "What do the stored docs say about router path selection?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both."
+    ]
+  },
+  {
+    "id": "eval-002",
+    "query": "Explain the project guidance for router path selection.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both."
+    ]
+  },
+  {
+    "id": "eval-003",
+    "query": "How does the assistant handle router path selection?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both."
+    ]
+  },
+  {
+    "id": "eval-004",
+    "query": "What is the documented rule for router path selection?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both."
+    ]
+  },
+  {
+    "id": "eval-005",
+    "query": "Summarize the local knowledge about router path selection.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both."
+    ]
+  },
+  {
+    "id": "eval-006",
+    "query": "What do the stored docs say about freshness cues?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent."
+    ]
+  },
+  {
+    "id": "eval-007",
+    "query": "Explain the project guidance for freshness cues.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent."
+    ]
+  },
+  {
+    "id": "eval-008",
+    "query": "How does the assistant handle freshness cues?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent."
+    ]
+  },
+  {
+    "id": "eval-009",
+    "query": "What is the documented rule for freshness cues?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent."
+    ]
+  },
+  {
+    "id": "eval-010",
+    "query": "Summarize the local knowledge about freshness cues.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent."
+    ]
+  },
+  {
+    "id": "eval-011",
+    "query": "What do the stored docs say about knowledge routing threshold?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper."
+    ]
+  },
+  {
+    "id": "eval-012",
+    "query": "Explain the project guidance for knowledge routing threshold.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper."
+    ]
+  },
+  {
+    "id": "eval-013",
+    "query": "How does the assistant handle knowledge routing threshold?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper."
+    ]
+  },
+  {
+    "id": "eval-014",
+    "query": "What is the documented rule for knowledge routing threshold?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper."
+    ]
+  },
+  {
+    "id": "eval-015",
+    "query": "Summarize the local knowledge about knowledge routing threshold.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper."
+    ]
+  },
+  {
+    "id": "eval-016",
+    "query": "What do the stored docs say about document chunking?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap."
+    ]
+  },
+  {
+    "id": "eval-017",
+    "query": "Explain the project guidance for document chunking.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap."
+    ]
+  },
+  {
+    "id": "eval-018",
+    "query": "How does the assistant handle document chunking?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap."
+    ]
+  },
+  {
+    "id": "eval-019",
+    "query": "What is the documented rule for document chunking?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap."
+    ]
+  },
+  {
+    "id": "eval-020",
+    "query": "Summarize the local knowledge about document chunking.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap."
+    ]
+  },
+  {
+    "id": "eval-021",
+    "query": "What do the stored docs say about default top-k retrieval?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "top-k",
+      "3"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3."
+    ]
+  },
+  {
+    "id": "eval-022",
+    "query": "Explain the project guidance for default top-k retrieval.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "top-k",
+      "3"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3."
+    ]
+  },
+  {
+    "id": "eval-023",
+    "query": "How does the assistant handle default top-k retrieval?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "top-k",
+      "3"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3."
+    ]
+  },
+  {
+    "id": "eval-024",
+    "query": "What is the documented rule for default top-k retrieval?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "top-k",
+      "3"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3."
+    ]
+  },
+  {
+    "id": "eval-025",
+    "query": "Summarize the local knowledge about default top-k retrieval.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "top-k",
+      "3"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3."
+    ]
+  },
+  {
+    "id": "eval-026",
+    "query": "What do the stored docs say about step trace fields?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview."
+    ]
+  },
+  {
+    "id": "eval-027",
+    "query": "Explain the project guidance for step trace fields.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview."
+    ]
+  },
+  {
+    "id": "eval-028",
+    "query": "How does the assistant handle step trace fields?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview."
+    ]
+  },
+  {
+    "id": "eval-029",
+    "query": "What is the documented rule for step trace fields?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview."
+    ]
+  },
+  {
+    "id": "eval-030",
+    "query": "Summarize the local knowledge about step trace fields.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview."
+    ]
+  },
+  {
+    "id": "eval-031",
+    "query": "What do the stored docs say about trace log file?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl."
+    ]
+  },
+  {
+    "id": "eval-032",
+    "query": "Explain the project guidance for trace log file.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl."
+    ]
+  },
+  {
+    "id": "eval-033",
+    "query": "How does the assistant handle trace log file?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl."
+    ]
+  },
+  {
+    "id": "eval-034",
+    "query": "What is the documented rule for trace log file?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl."
+    ]
+  },
+  {
+    "id": "eval-035",
+    "query": "Summarize the local knowledge about trace log file.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl."
+    ]
+  },
+  {
+    "id": "eval-036",
+    "query": "What do the stored docs say about container runtime?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000."
+    ]
+  },
+  {
+    "id": "eval-037",
+    "query": "Explain the project guidance for container runtime.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000."
+    ]
+  },
+  {
+    "id": "eval-038",
+    "query": "How does the assistant handle container runtime?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000."
+    ]
+  },
+  {
+    "id": "eval-039",
+    "query": "What is the documented rule for container runtime?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000."
+    ]
+  },
+  {
+    "id": "eval-040",
+    "query": "Summarize the local knowledge about container runtime.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000."
+    ]
+  },
+  {
+    "id": "eval-041",
+    "query": "What do the stored docs say about ci pipeline?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main."
+    ]
+  },
+  {
+    "id": "eval-042",
+    "query": "Explain the project guidance for ci pipeline.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main."
+    ]
+  },
+  {
+    "id": "eval-043",
+    "query": "How does the assistant handle ci pipeline?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main."
+    ]
+  },
+  {
+    "id": "eval-044",
+    "query": "What is the documented rule for ci pipeline?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main."
+    ]
+  },
+  {
+    "id": "eval-045",
+    "query": "Summarize the local knowledge about ci pipeline.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main."
+    ]
+  },
+  {
+    "id": "eval-046",
+    "query": "What do the stored docs say about evaluation dataset size?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions."
+    ]
+  },
+  {
+    "id": "eval-047",
+    "query": "Explain the project guidance for evaluation dataset size.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions."
+    ]
+  },
+  {
+    "id": "eval-048",
+    "query": "How does the assistant handle evaluation dataset size?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions."
+    ]
+  },
+  {
+    "id": "eval-049",
+    "query": "What is the documented rule for evaluation dataset size?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions."
+    ]
+  },
+  {
+    "id": "eval-050",
+    "query": "Summarize the local knowledge about evaluation dataset size.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions."
+    ]
+  },
+  {
+    "id": "eval-051",
+    "query": "What do the stored docs say about faithfulness fallback scoring?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "faithfulness",
+      "lexical",
+      "cited",
+      "ragas"
+    ],
+    "reference_answer": "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable.",
+    "reference_contexts": [
+      "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable."
+    ]
+  },
+  {
+    "id": "eval-052",
+    "query": "Explain the project guidance for faithfulness fallback scoring.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "faithfulness",
+      "lexical",
+      "cited",
+      "ragas"
+    ],
+    "reference_answer": "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable.",
+    "reference_contexts": [
+      "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable."
+    ]
+  },
+  {
+    "id": "eval-053",
+    "query": "How does the assistant handle faithfulness fallback scoring?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "faithfulness",
+      "lexical",
+      "cited",
+      "ragas"
+    ],
+    "reference_answer": "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable.",
+    "reference_contexts": [
+      "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable."
+    ]
+  },
+  {
+    "id": "eval-054",
+    "query": "What is the documented rule for faithfulness fallback scoring?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "faithfulness",
+      "lexical",
+      "cited",
+      "ragas"
+    ],
+    "reference_answer": "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable.",
+    "reference_contexts": [
+      "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable."
+    ]
+  },
+  {
+    "id": "eval-055",
+    "query": "Summarize the local knowledge about faithfulness fallback scoring.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "faithfulness",
+      "lexical",
+      "cited",
+      "ragas"
+    ],
+    "reference_answer": "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable.",
+    "reference_contexts": [
+      "Faithfulness is approximated with lexical support against cited evidence when RAGAS is unavailable."
+    ]
+  },
+  {
+    "id": "eval-056",
+    "query": "What do the stored docs say about cache ttl?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "cached",
+      "10",
+      "minutes",
+      "latency"
+    ],
+    "reference_answer": "Repeated queries are cached in memory for 10 minutes to reduce latency.",
+    "reference_contexts": [
+      "Repeated queries are cached in memory for 10 minutes to reduce latency."
+    ]
+  },
+  {
+    "id": "eval-057",
+    "query": "Explain the project guidance for cache ttl.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "cached",
+      "10",
+      "minutes",
+      "latency"
+    ],
+    "reference_answer": "Repeated queries are cached in memory for 10 minutes to reduce latency.",
+    "reference_contexts": [
+      "Repeated queries are cached in memory for 10 minutes to reduce latency."
+    ]
+  },
+  {
+    "id": "eval-058",
+    "query": "How does the assistant handle cache ttl?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "cached",
+      "10",
+      "minutes",
+      "latency"
+    ],
+    "reference_answer": "Repeated queries are cached in memory for 10 minutes to reduce latency.",
+    "reference_contexts": [
+      "Repeated queries are cached in memory for 10 minutes to reduce latency."
+    ]
+  },
+  {
+    "id": "eval-059",
+    "query": "What is the documented rule for cache ttl?",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "cached",
+      "10",
+      "minutes",
+      "latency"
+    ],
+    "reference_answer": "Repeated queries are cached in memory for 10 minutes to reduce latency.",
+    "reference_contexts": [
+      "Repeated queries are cached in memory for 10 minutes to reduce latency."
+    ]
+  },
+  {
+    "id": "eval-060",
+    "query": "Summarize the local knowledge about cache ttl.",
+    "expected_route": "knowledge",
+    "required_keywords": [
+      "cached",
+      "10",
+      "minutes",
+      "latency"
+    ],
+    "reference_answer": "Repeated queries are cached in memory for 10 minutes to reduce latency.",
+    "reference_contexts": [
+      "Repeated queries are cached in memory for 10 minutes to reduce latency."
+    ]
+  },
+  {
+    "id": "eval-061",
+    "query": "What does the latest web note say about search latency?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-062",
+    "query": "What does the current web note say about search latency?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-063",
+    "query": "Summarize the recent web note about search latency.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-064",
+    "query": "What fresh update exists for search latency?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-065",
+    "query": "What does the newest note mention about search latency?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-066",
+    "query": "What does the latest web note say about hallucination control?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-067",
+    "query": "What does the current web note say about hallucination control?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-068",
+    "query": "Summarize the recent web note about hallucination control.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-069",
+    "query": "What fresh update exists for hallucination control?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-070",
+    "query": "What does the newest note mention about hallucination control?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-071",
+    "query": "What does the latest web note say about route tagging?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "traced",
+      "knowledge",
+      "hybrid"
+    ],
+    "reference_answer": "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-072",
+    "query": "What does the current web note say about route tagging?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "traced",
+      "knowledge",
+      "hybrid"
+    ],
+    "reference_answer": "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-073",
+    "query": "Summarize the recent web note about route tagging.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "traced",
+      "knowledge",
+      "hybrid"
+    ],
+    "reference_answer": "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-074",
+    "query": "What fresh update exists for route tagging?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "traced",
+      "knowledge",
+      "hybrid"
+    ],
+    "reference_answer": "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-075",
+    "query": "What does the newest note mention about route tagging?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "traced",
+      "knowledge",
+      "hybrid"
+    ],
+    "reference_answer": "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-076",
+    "query": "What does the latest web note say about EC2 restart handling?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-077",
+    "query": "What does the current web note say about EC2 restart handling?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-078",
+    "query": "Summarize the recent web note about EC2 restart handling.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-079",
+    "query": "What fresh update exists for EC2 restart handling?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-080",
+    "query": "What does the newest note mention about EC2 restart handling?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-081",
+    "query": "What does the latest web note say about retrieval bootstrap?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-082",
+    "query": "What does the current web note say about retrieval bootstrap?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-083",
+    "query": "Summarize the recent web note about retrieval bootstrap.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-084",
+    "query": "What fresh update exists for retrieval bootstrap?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-085",
+    "query": "What does the newest note mention about retrieval bootstrap?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-086",
+    "query": "What does the latest web note say about hybrid questions?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-087",
+    "query": "What does the current web note say about hybrid questions?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-088",
+    "query": "Summarize the recent web note about hybrid questions.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-089",
+    "query": "What fresh update exists for hybrid questions?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-090",
+    "query": "What does the newest note mention about hybrid questions?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-091",
+    "query": "What does the latest web note say about regression gate metrics?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-092",
+    "query": "What does the current web note say about regression gate metrics?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-093",
+    "query": "Summarize the recent web note about regression gate metrics.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-094",
+    "query": "What fresh update exists for regression gate metrics?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-095",
+    "query": "What does the newest note mention about regression gate metrics?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-096",
+    "query": "What does the latest web note say about trustworthy answers?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-097",
+    "query": "What does the current web note say about trustworthy answers?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-098",
+    "query": "Summarize the recent web note about trustworthy answers.",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-099",
+    "query": "What fresh update exists for trustworthy answers?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-100",
+    "query": "What does the newest note mention about trustworthy answers?",
+    "expected_route": "internet",
+    "required_keywords": [
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-101",
+    "query": "What do the stored docs say about router path selection, and what does the latest note say about search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-102",
+    "query": "Explain the local rule for router path selection, then add the current web note on search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-103",
+    "query": "Summarize both the internal guidance for router path selection and the recent note about search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-104",
+    "query": "Combine the project docs on router path selection with the latest update on search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-105",
+    "query": "Give the stored answer for router path selection plus the current web answer for search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-106",
+    "query": "What is the local policy for router path selection, and what fresh guidance exists for search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-107",
+    "query": "Pair the internal docs on router path selection with the latest note about search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-108",
+    "query": "What do the docs say about router path selection, and what does the newest note add about search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-109",
+    "query": "Summarize the stored fact on router path selection together with the recent note on search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-110",
+    "query": "How does the assistant describe router path selection, and what does the latest web note say about search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "router",
+      "knowledge",
+      "internet",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "The router helper decides whether a question should go to knowledge, internet, or both. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "The router helper decides whether a question should go to knowledge, internet, or both.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-111",
+    "query": "What do the stored docs say about freshness cues, and what does the latest note say about hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-112",
+    "query": "Explain the local rule for freshness cues, then add the current web note on hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-113",
+    "query": "Summarize both the internal guidance for freshness cues and the recent note about hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-114",
+    "query": "Combine the project docs on freshness cues with the latest update on hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-115",
+    "query": "Give the stored answer for freshness cues plus the current web answer for hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-116",
+    "query": "What is the local policy for freshness cues, and what fresh guidance exists for hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-117",
+    "query": "Pair the internal docs on freshness cues with the latest note about hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-118",
+    "query": "What do the docs say about freshness cues, and what does the newest note add about hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-119",
+    "query": "Summarize the stored fact on freshness cues together with the recent note on hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-120",
+    "query": "How does the assistant describe freshness cues, and what does the latest web note say about hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "freshness",
+      "latest",
+      "current",
+      "recent",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "Freshness cues include words like latest, current, today, or recent. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "Freshness cues include words like latest, current, today, or recent.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-121",
+    "query": "What do the stored docs say about knowledge routing threshold, and what does the latest note say about route tagging?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-122",
+    "query": "Explain the local rule for knowledge routing threshold, then add the current web note on route tagging.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-123",
+    "query": "Summarize both the internal guidance for knowledge routing threshold and the recent note about route tagging.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-124",
+    "query": "Combine the project docs on knowledge routing threshold with the latest update on route tagging.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-125",
+    "query": "Give the stored answer for knowledge routing threshold plus the current web answer for route tagging.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-126",
+    "query": "What is the local policy for knowledge routing threshold, and what fresh guidance exists for route tagging?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-127",
+    "query": "Pair the internal docs on knowledge routing threshold with the latest note about route tagging.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-128",
+    "query": "What do the docs say about knowledge routing threshold, and what does the newest note add about route tagging?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-129",
+    "query": "Summarize the stored fact on knowledge routing threshold together with the recent note on route tagging.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-130",
+    "query": "How does the assistant describe knowledge routing threshold, and what does the latest web note say about route tagging?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "0.18",
+      "knowledge",
+      "stored",
+      "latest",
+      "traced",
+      "hybrid"
+    ],
+    "reference_answer": "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper. The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid.",
+    "reference_contexts": [
+      "If a stored-document match score is above 0.18 and no freshness cue appears, the router sends the query to the knowledge helper.",
+      "The latest observability note says successful agent teams traced every node and tagged routes as knowledge, internet, or hybrid."
+    ]
+  },
+  {
+    "id": "eval-131",
+    "query": "What do the stored docs say about document chunking, and what does the latest note say about EC2 restart handling?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-132",
+    "query": "Explain the local rule for document chunking, then add the current web note on EC2 restart handling.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-133",
+    "query": "Summarize both the internal guidance for document chunking and the recent note about EC2 restart handling.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-134",
+    "query": "Combine the project docs on document chunking with the latest update on EC2 restart handling.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-135",
+    "query": "Give the stored answer for document chunking plus the current web answer for EC2 restart handling.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-136",
+    "query": "What is the local policy for document chunking, and what fresh guidance exists for EC2 restart handling?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-137",
+    "query": "Pair the internal docs on document chunking with the latest note about EC2 restart handling.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-138",
+    "query": "What do the docs say about document chunking, and what does the newest note add about EC2 restart handling?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-139",
+    "query": "Summarize the stored fact on document chunking together with the recent note on EC2 restart handling.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-140",
+    "query": "How does the assistant describe document chunking, and what does the latest web note say about EC2 restart handling?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "800",
+      "120",
+      "overlap",
+      "current",
+      "ec2",
+      "docker compose",
+      "systemd"
+    ],
+    "reference_answer": "Documents are chunked at about 800 characters with 120 characters of overlap. The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart.",
+    "reference_contexts": [
+      "Documents are chunked at about 800 characters with 120 characters of overlap.",
+      "The current deployment note says small FastAPI services on EC2 commonly use docker compose plus systemd for automatic restart."
+    ]
+  },
+  {
+    "id": "eval-141",
+    "query": "What do the stored docs say about default top-k retrieval, and what does the latest note say about retrieval bootstrap?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-142",
+    "query": "Explain the local rule for default top-k retrieval, then add the current web note on retrieval bootstrap.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-143",
+    "query": "Summarize both the internal guidance for default top-k retrieval and the recent note about retrieval bootstrap.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-144",
+    "query": "Combine the project docs on default top-k retrieval with the latest update on retrieval bootstrap.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-145",
+    "query": "Give the stored answer for default top-k retrieval plus the current web answer for retrieval bootstrap.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-146",
+    "query": "What is the local policy for default top-k retrieval, and what fresh guidance exists for retrieval bootstrap?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-147",
+    "query": "Pair the internal docs on default top-k retrieval with the latest note about retrieval bootstrap.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-148",
+    "query": "What do the docs say about default top-k retrieval, and what does the newest note add about retrieval bootstrap?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-149",
+    "query": "Summarize the stored fact on default top-k retrieval together with the recent note on retrieval bootstrap.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-150",
+    "query": "How does the assistant describe default top-k retrieval, and what does the latest web note say about retrieval bootstrap?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "top-k",
+      "3",
+      "latest",
+      "hashed embeddings",
+      "managed vector store"
+    ],
+    "reference_answer": "The default top-k retrieval value is 3. The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store.",
+    "reference_contexts": [
+      "The default top-k retrieval value is 3.",
+      "The latest vector note says teams often start with local hashed embeddings before swapping in a managed vector store."
+    ]
+  },
+  {
+    "id": "eval-151",
+    "query": "What do the stored docs say about step trace fields, and what does the latest note say about hybrid questions?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-152",
+    "query": "Explain the local rule for step trace fields, then add the current web note on hybrid questions.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-153",
+    "query": "Summarize both the internal guidance for step trace fields and the recent note about hybrid questions.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-154",
+    "query": "Combine the project docs on step trace fields with the latest update on hybrid questions.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-155",
+    "query": "Give the stored answer for step trace fields plus the current web answer for hybrid questions.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-156",
+    "query": "What is the local policy for step trace fields, and what fresh guidance exists for hybrid questions?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-157",
+    "query": "Pair the internal docs on step trace fields with the latest note about hybrid questions.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-158",
+    "query": "What do the docs say about step trace fields, and what does the newest note add about hybrid questions?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-159",
+    "query": "Summarize the stored fact on step trace fields together with the recent note on hybrid questions.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-160",
+    "query": "How does the assistant describe step trace fields, and what does the latest web note say about hybrid questions?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "trace",
+      "duration",
+      "token",
+      "cost",
+      "recent",
+      "internal retrieval",
+      "web search",
+      "current updates"
+    ],
+    "reference_answer": "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview. The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates.",
+    "reference_contexts": [
+      "Every helper emits a step trace with helper name, duration, token estimate, estimated cost, input preview, and output preview.",
+      "The recent routing note says teams improved answer quality by running both internal retrieval and web search when a question mixed evergreen facts with current updates."
+    ]
+  },
+  {
+    "id": "eval-161",
+    "query": "What do the stored docs say about trace log file, and what does the latest note say about regression gate metrics?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-162",
+    "query": "Explain the local rule for trace log file, then add the current web note on regression gate metrics.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-163",
+    "query": "Summarize both the internal guidance for trace log file and the recent note about regression gate metrics.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-164",
+    "query": "Combine the project docs on trace log file with the latest update on regression gate metrics.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-165",
+    "query": "Give the stored answer for trace log file plus the current web answer for regression gate metrics.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-166",
+    "query": "What is the local policy for trace log file, and what fresh guidance exists for regression gate metrics?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-167",
+    "query": "Pair the internal docs on trace log file with the latest note about regression gate metrics.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-168",
+    "query": "What do the docs say about trace log file, and what does the newest note add about regression gate metrics?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-169",
+    "query": "Summarize the stored fact on trace log file together with the recent note on regression gate metrics.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-170",
+    "query": "How does the assistant describe trace log file, and what does the latest web note say about regression gate metrics?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "jsonl",
+      "logs/traces.jsonl",
+      "latest",
+      "regression",
+      "faithfulness",
+      "latency"
+    ],
+    "reference_answer": "JSONL traces are written to logs/traces.jsonl. The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together.",
+    "reference_contexts": [
+      "JSONL traces are written to logs/traces.jsonl.",
+      "The latest CI note says regression gates are most useful when they block merges on faithfulness, relevance, and latency together."
+    ]
+  },
+  {
+    "id": "eval-171",
+    "query": "What do the stored docs say about container runtime, and what does the latest note say about trustworthy answers?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-172",
+    "query": "Explain the local rule for container runtime, then add the current web note on trustworthy answers.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-173",
+    "query": "Summarize both the internal guidance for container runtime and the recent note about trustworthy answers.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-174",
+    "query": "Combine the project docs on container runtime with the latest update on trustworthy answers.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-175",
+    "query": "Give the stored answer for container runtime plus the current web answer for trustworthy answers.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-176",
+    "query": "What is the local policy for container runtime, and what fresh guidance exists for trustworthy answers?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-177",
+    "query": "Pair the internal docs on container runtime with the latest note about trustworthy answers.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-178",
+    "query": "What do the docs say about container runtime, and what does the newest note add about trustworthy answers?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-179",
+    "query": "Summarize the stored fact on container runtime together with the recent note on trustworthy answers.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-180",
+    "query": "How does the assistant describe container runtime, and what does the latest web note say about trustworthy answers?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "fastapi",
+      "uvicorn",
+      "docker",
+      "8000",
+      "current",
+      "primary evidence",
+      "i don't know",
+      "trustworthy"
+    ],
+    "reference_answer": "The API runs with FastAPI and Uvicorn inside Docker on port 8000. The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin.",
+    "reference_contexts": [
+      "The API runs with FastAPI and Uvicorn inside Docker on port 8000.",
+      "The current source-ranking note says assistants become more trustworthy when they prefer primary evidence and say I don't know when support is thin."
+    ]
+  },
+  {
+    "id": "eval-181",
+    "query": "What do the stored docs say about ci pipeline, and what does the latest note say about search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-182",
+    "query": "Explain the local rule for ci pipeline, then add the current web note on search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-183",
+    "query": "Summarize both the internal guidance for ci pipeline and the recent note about search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-184",
+    "query": "Combine the project docs on ci pipeline with the latest update on search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-185",
+    "query": "Give the stored answer for ci pipeline plus the current web answer for search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-186",
+    "query": "What is the local policy for ci pipeline, and what fresh guidance exists for search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-187",
+    "query": "Pair the internal docs on ci pipeline with the latest note about search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-188",
+    "query": "What do the docs say about ci pipeline, and what does the newest note add about search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-189",
+    "query": "Summarize the stored fact on ci pipeline together with the recent note on search latency.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-190",
+    "query": "How does the assistant describe ci pipeline, and what does the latest web note say about search latency?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "github",
+      "actions",
+      "pull",
+      "evaluation",
+      "latest",
+      "900",
+      "caching",
+      "top five"
+    ],
+    "reference_answer": "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main. The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results.",
+    "reference_contexts": [
+      "GitHub Actions runs unit tests and the evaluation gate on pull requests and pushes to main.",
+      "The latest demo web note says teams kept search latency near 900 milliseconds by caching repeated queries and reranking only the top five results."
+    ]
+  },
+  {
+    "id": "eval-191",
+    "query": "What do the stored docs say about evaluation dataset size, and what does the latest note say about hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-192",
+    "query": "Explain the local rule for evaluation dataset size, then add the current web note on hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-193",
+    "query": "Summarize both the internal guidance for evaluation dataset size and the recent note about hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-194",
+    "query": "Combine the project docs on evaluation dataset size with the latest update on hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-195",
+    "query": "Give the stored answer for evaluation dataset size plus the current web answer for hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-196",
+    "query": "What is the local policy for evaluation dataset size, and what fresh guidance exists for hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-197",
+    "query": "Pair the internal docs on evaluation dataset size with the latest note about hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-198",
+    "query": "What do the docs say about evaluation dataset size, and what does the newest note add about hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-199",
+    "query": "Summarize the stored fact on evaluation dataset size together with the recent note on hallucination control.",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  },
+  {
+    "id": "eval-200",
+    "query": "How does the assistant describe evaluation dataset size, and what does the latest web note say about hallucination control?",
+    "expected_route": "hybrid",
+    "required_keywords": [
+      "200",
+      "deterministic",
+      "dataset",
+      "current",
+      "hallucinations",
+      "i don't know",
+      "source support"
+    ],
+    "reference_answer": "The evaluation harness builds a dataset of 200 deterministic questions. The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence.",
+    "reference_contexts": [
+      "The evaluation harness builds a dataset of 200 deterministic questions.",
+      "The current demo evaluation note says hallucinations fell when teams added explicit I don't know fallbacks and checked source support sentence by sentence."
+    ]
+  }
+]

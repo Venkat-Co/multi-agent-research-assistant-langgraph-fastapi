@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Console</title>
+    <link rel="stylesheet" href="/ui/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Multi-Agent Research Assistant</p>
+          <h1>Research Console</h1>
+        </div>
+        <div class="topbar-actions">
+          <button id="reindex-button" class="secondary-button" type="button">Reindex Knowledge Base</button>
+          <a class="secondary-button link-button" href="/docs">API Docs</a>
+        </div>
+      </header>
+
+      <section class="status-strip" aria-label="Runtime status">
+        <div class="status-item">
+          <span class="status-label">Workflow</span>
+          <strong id="status-workflow">Loading</strong>
+        </div>
+        <div class="status-item">
+          <span class="status-label">Knowledge Store</span>
+          <strong id="status-knowledge">Loading</strong>
+        </div>
+        <div class="status-item">
+          <span class="status-label">Web Search</span>
+          <strong id="status-web">Loading</strong>
+        </div>
+        <div class="status-item">
+          <span class="status-label">Providers</span>
+          <strong id="status-providers">Loading</strong>
+        </div>
+      </section>
+
+      <main class="workspace">
+        <section class="query-panel">
+          <div class="panel-header">
+            <h2>Ask a question</h2>
+            <p>Route through stored knowledge, fresh web context, or both.</p>
+          </div>
+
+          <form id="ask-form" class="query-form">
+            <label class="field">
+              <span>Question</span>
+              <textarea
+                id="query-input"
+                name="query"
+                rows="7"
+                placeholder="Ask about system behavior, deployment, evaluation, or current notes."
+              ></textarea>
+            </label>
+
+            <div class="controls-row">
+              <label class="field compact-field">
+                <span>Top K</span>
+                <input id="top-k-input" name="top_k" type="number" min="1" max="8" value="3" />
+              </label>
+
+              <label class="toggle">
+                <input id="cache-input" name="use_cache" type="checkbox" checked />
+                <span>Use cache</span>
+              </label>
+            </div>
+
+            <div class="action-row">
+              <button class="primary-button" type="submit">Run Research Flow</button>
+              <button id="clear-button" class="secondary-button" type="button">Clear</button>
+            </div>
+          </form>
+
+          <section class="examples" aria-label="Example questions">
+            <div class="panel-header">
+              <h2>Quick prompts</h2>
+              <p>Use these to exercise each helper path.</p>
+            </div>
+            <div class="example-list">
+              <button class="example-chip" type="button" data-query="How long are repeated queries cached?">Knowledge query</button>
+              <button class="example-chip" type="button" data-query="What does the latest demo web note say about search latency?">Internet query</button>
+              <button class="example-chip" type="button" data-query="What do the stored docs say about router path selection and what does the latest note say about search latency?">Hybrid query</button>
+              <button class="example-chip" type="button" data-query="What fields are logged for each helper step?">Observability query</button>
+            </div>
+          </section>
+
+          <section class="examples" aria-label="Document upload">
+            <div class="panel-header">
+              <h2>Add knowledge</h2>
+              <p>Upload `.md`, `.txt`, `.json`, or `.pdf` files and reindex automatically.</p>
+            </div>
+            <form id="upload-form" class="upload-form">
+              <label class="field">
+                <span>Document</span>
+                <input id="upload-input" name="file" type="file" accept=".md,.txt,.json,.pdf" />
+              </label>
+              <div class="action-row">
+                <button id="upload-button" class="secondary-button" type="submit">Upload And Reindex</button>
+              </div>
+            </form>
+            <p id="upload-state" class="muted-text">Uploaded files are stored under the knowledge uploads folder.</p>
+          </section>
+        </section>
+
+        <section class="results-panel">
+          <div class="panel-header">
+            <h2>Response</h2>
+            <p id="response-state">Ready for a question.</p>
+          </div>
+
+          <section class="summary-band" aria-label="Execution summary">
+            <div class="summary-item">
+              <span class="status-label">Route</span>
+              <strong id="route-pill" class="route-pill route-idle">Idle</strong>
+            </div>
+            <div class="summary-item">
+              <span class="status-label">Latency</span>
+              <strong id="latency-value">-</strong>
+            </div>
+            <div class="summary-item">
+              <span class="status-label">Confidence</span>
+              <strong id="confidence-value">-</strong>
+            </div>
+            <div class="summary-item">
+              <span class="status-label">Cache</span>
+              <strong id="cache-value">-</strong>
+            </div>
+          </section>
+
+          <section class="content-band">
+            <div class="result-block">
+              <h3>Answer</h3>
+              <p id="answer-text" class="answer-text">Responses will appear here.</p>
+            </div>
+
+            <div class="result-block">
+              <h3>Routing reason</h3>
+              <p id="reason-text" class="muted-text">The router explanation will appear here.</p>
+            </div>
+          </section>
+
+          <section class="data-grid">
+            <div class="data-section">
+              <div class="panel-header">
+                <h2>Sources</h2>
+                <p>Evidence used by the final writer.</p>
+              </div>
+              <div id="sources-list" class="stack-list empty-state">No sources yet.</div>
+            </div>
+
+            <div class="data-section">
+              <div class="panel-header">
+                <h2>Steps</h2>
+                <p>Latency, cost, and helper activity.</p>
+              </div>
+              <div id="steps-list" class="stack-list empty-state">No step traces yet.</div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="/ui/app.js" defer></script>
+  </body>
+</html>

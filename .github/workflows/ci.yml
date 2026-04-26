@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install package
+        run: pip install .
+
+      - name: Generate evaluation dataset
+        run: python3 scripts/generate_eval_dataset.py
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Run regression gate
+        run: python3 scripts/run_eval.py --enforce-thresholds
